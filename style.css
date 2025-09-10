@@ -1,0 +1,85 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: url('https://i.pinimg.com/736x/ed/96/36/ed963692a216256f42061086a13a0308.jpg') no-repeat center center fixed;
+  background-size: cover;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+#main-menu, #game-area {
+  margin-top: 100px;
+  
+  display: inline-block;
+  padding: 40px 60px 30px 60px;
+  
+  
+}
+
+h1, h2 {
+  color: #500020;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+button {
+  padding: 12px 28px;
+  font-size: 18px;
+  margin-top: 20px;
+  cursor: pointer;
+  background-color: rgb(141, 30, 52);
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  transition: background 0.3s, transform 0.2s;
+  box-shadow: 0 4px 12px rgba(67,198,172,0.15);
+}
+/*button:hover {
+  background: linear-gradient(90deg, #af8243 0%, #620436 100%);
+  transform: translateY(-2px) scale(1.05);
+}*/
+
+.input-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+}
+
+#guess-input {
+  width: 70px;
+  font-size: 20px;
+  padding: 8px;
+  margin-right: 12px;
+  border: 2px solid #43c6ac;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.2s;
+}
+#guess-input:focus {
+  border: 2px solid #191654;
+/}
+
+#lifes {
+  position: fixed;
+  bottom: 30px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 22px;
+  color: #191654;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 8px #fff;
+}
+
+#message {
+  margin-top: 24px;
+  color: #e63946;
+  font-weight: bold;
+  font-size: 20px;
+  min-height: 28px;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 8px #fff;
+}
