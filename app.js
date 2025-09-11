@@ -1,14 +1,12 @@
 let randomNumber;
 let lifes = 10;
-
-const mainMenu = document.getElementById('main-menu');
-const gameArea = document.getElementById('game-area');
-const playBtn = document.getElementById('play-btn');
-const submitBtn = document.getElementById('submit-btn');
-const guessInput = document.getElementById('guess-input');
-const lifeCount = document.getElementById('life-count');
+const mainMenu = document.getElementById('main');
+const gameArea = document.getElementById('game');
+const playBtn = document.getElementById('play');
+const submitBtn = document.getElementById('submit');
+const guessInput = document.getElementById('guess');
+const lifeCount = document.getElementById('life');
 const message = document.getElementById('message');
-
 function startGame() {
   randomNumber = Math.floor(Math.random() * 100) + 1;
   lifes = 10;
@@ -18,7 +16,6 @@ function startGame() {
   mainMenu.style.display = 'none';
   gameArea.style.display = 'block';
 }
-
 function checkGuess() {
   const guess = Number(guessInput.value);
   if (!guess || guess < 10 || guess > 100) {
@@ -38,11 +35,11 @@ function checkGuess() {
   message.textContent = guess < randomNumber ? 'Too low!' : 'Too high!';
   guessInput.value = '';
 }
-
 if (playBtn) playBtn.onclick = startGame;
 if (submitBtn) submitBtn.onclick = checkGuess;
 if (guessInput) {
   guessInput.addEventListener('keydown', function(e) {
     if (e.key === 'Enter') checkGuess();
     });
+
 }
