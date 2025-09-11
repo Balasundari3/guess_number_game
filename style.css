@@ -8,7 +8,7 @@ body {
   min-height: 100vh;
 }
 
-#main-menu, #game-area {
+#main, #game {
   margin-top: 100px;
   
   display: inline-block;
@@ -40,14 +40,14 @@ button {
   transform: translateY(-2px) scale(1.05);
 }*/
 
-.input-row {
+.input {
   display: flex;
   justify-content: center;
   align-items: center;
   margin-top: 30px;
 }
 
-#guess-input {
+#guess {
   width: 70px;
   font-size: 20px;
   padding: 8px;
@@ -57,7 +57,7 @@ button {
   outline: none;
   transition: border 0.2s;
 }
-#guess-input:focus {
+#guess:focus {
   border: 2px solid #191654;
 /}
 
@@ -83,3 +83,4 @@ button {
   letter-spacing: 1px;
   text-shadow: 1px 1px 8px #fff;
 }
+
